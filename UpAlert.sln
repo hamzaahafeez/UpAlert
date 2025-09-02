@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.35425.106
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9092AA53-FB77-4645-B42D-1CCCA6BD08BD}") = "UpAlert", "UpAlert\UpAlert.njsproj", "{5BD83013-7F71-4E87-8660-893D9A1B3521}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5BD83013-7F71-4E87-8660-893D9A1B3521}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5BD83013-7F71-4E87-8660-893D9A1B3521}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5BD83013-7F71-4E87-8660-893D9A1B3521}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5BD83013-7F71-4E87-8660-893D9A1B3521}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AEF03B48-FA27-4F93-8C61-ECE76BFF8B04}
+	EndGlobalSection
+EndGlobal
